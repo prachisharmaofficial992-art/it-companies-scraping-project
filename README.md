@@ -47,6 +47,4 @@ py it_companies_analysis.py
 5. CSV export
 6. Basic analysis report
 
-## Notes
-- The website content can change anytime, so CSS selectors may need updates later.
-- Use this project for learning and educational purposes.
+
