@@ -1,0 +1,13 @@
+IT Companies Project Summary
+------------------------------
+Total companies: 100
+Total market cap (Billion USD): 45579.56
+Average market cap (Billion USD): 455.80
+Largest company: NVIDIA (5084.00 B USD)
+
+Top 5 countries by company count:
+- USA: 56
+- China: 10
+- Japan: 8
+- Taiwan: 7
+- Netherlands: 4
